@@ -1,0 +1,127 @@
+# =========================================================================
+# Falcon .gitignore
+# Excludes sensitive data, credentials, generated builds, and local artifacts
+# =========================================================================
+
+# --- Build Artifacts & Packaging ---
+target/
+dist/
+staging/
+installer/
+build/
+bin/
+out/
+*.class
+*.jar
+!**/maven-wrapper.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.exe
+*.msi
+
+# --- Sensitive Credentials & Configurations ---
+config/*.properties
+!config/*.properties.example
+config/session.properties
+config/email.properties
+config/supabase.properties
+config/supabase.sandbox.properties
+
+# --- Local Databases, Data & Checkpoints ---
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# --- Local Backups, Logs & Versions ---
+backups/
+logs/
+versions/
+*.log
+*.jsonl
+.migration-*
+
+# --- Decompiler, Scratches & Ad-hoc Testing ---
+scratch/
+lib/
+src/main/java/com/falcon/scratch/
+cfr.jar
+procyon.jar
+*.bak
+*.tmp
+dashboard_*.txt
+test_results*.txt
+missing_methods.txt
+sources.txt
+update_sharing.cs
+x
+
+# Temporary root diagnostic & test scripts
+CheckDB*.java
+CheckID76*.java
+CheckIntegrationUser.java
+CheckMissed*.java
+CheckQueries*.java
+CheckRealDB*.java
+CheckUploaded*.java
+CheckUser5*.java
+DebugPaths*.java
+DiagnoseBug*.java
+ListZip*.java
+Test.java
+TestDataFlow.java
+TestDeletedFile.java
+TestPicker*.java
+
+# --- IDEs & Editor Configuration ---
+.idea/
+.idea
+.cursor/
+.cursor
+.vscode/
+.vscode
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+.nbproject/
+.nbbuild/
+.nbdist/
+
+# --- Operating System Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+
+# --- Private release and QA material ---
+/log.txt
+/app_sources.txt
+/cp.txt
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+signup-fixture.json
+sharing-fixtures.json
+sandbox.env
+**/session.properties
+**/supabase.sandbox.properties
+# Publish only reviewed documentation. Keep operational reports and evidence local.
+/docs/*
+!/docs/INSTALLATION.md
+!/docs/RELEASE_V1.0.md
+!/docs/screenshots/
+/docs/screenshots/*
+!/docs/screenshots/falcon-v1-welcome.png
+!/docs/screenshots/falcon-v1-sign-in.png
+!/docs/screenshots/falcon-v1-sign-up.png

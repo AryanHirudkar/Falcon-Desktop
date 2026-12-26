@@ -1,0 +1,20 @@
+# =========================================================================
+# Falcon Email Configuration Example
+# =========================================================================
+#
+# Configure SMTP credentials for sending OTP verification codes and alerts.
+#
+# Instructions:
+# 1. Copy this template to config/email.properties:
+#    cp config/email.properties.example config/email.properties
+# 2. Update with your SMTP provider details (e.g. Gmail App Password).
+#
+# NOTE: Do NOT commit your real config/email.properties to source control.
+# =========================================================================
+
+mail.smtp.host=smtp.gmail.com
+mail.smtp.port=587
+mail.smtp.auth=true
+mail.smtp.starttls.enable=true
+email.sender=fixture-4dd1c6297ef1@example.invalid
+email.password=your-app-specific-password

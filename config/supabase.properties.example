@@ -1,0 +1,16 @@
+# Falcon Supabase Storage Configuration
+#
+# Required for remote backup uploads (Phase 4D).
+#
+# Setup:
+# 1. Create a Supabase project at https://supabase.com
+# 2. Create a private Storage bucket named: falcon-backups
+# 3. Add a Storage policy allowing anon uploads to falcon-backups
+#    (see project documentation for the recommended policy SQL)
+# 4. Copy this file to config/supabase.properties and fill in your values.
+#
+# WARNING: Do NOT commit config/supabase.properties with real credentials.
+
+supabase.url=YOUR_SUPABASE_PROJECT_URL
+supabase.key=YOUR_SUPABASE_ANON_KEY
+supabase.bucket=falcon-backups
